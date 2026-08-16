@@ -9,6 +9,7 @@ __pycache__/
 .env
 checkpoints.db*
 
-# 강의자료: 03 PDF만 공개
+# 강의자료: 03 PDF와 시연 영상만 공개
 2026-08-14-langgraph-강의/*
 !2026-08-14-langgraph-강의/03_LangGraph_멀티에이전트_특강.pdf
+!2026-08-14-langgraph-강의/langgraph_시연_영상.mp4
